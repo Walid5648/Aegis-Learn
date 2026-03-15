@@ -23,7 +23,7 @@ Developed for the **SMU Hackathon 5th Edition**, Aegis Learn addresses the core 
 ## 🏗️ System Architecture
 * **Frontend**: Next.js / React (TypeScript) for a clear, intuitive, and user-friendly interface.
 * **Backend**: FastAPI (Python) utilizing a modular design where system components have defined responsibilities.
-* **AI Engine**: Locally-hosted **Phi-3 (3.8B)** model, fully compliant with the 5-billion parameter hackathon constraint[.
+* **AI Engine**: Locally-hosted **Phi-3 (3.8B)** model, fully compliant with the 5-billion parameter hackathon constraint.
 
 ---
-**Developed for the SMU Hackathon 5th Edition: Education in the Era of Artificial Intelligence.**# Aegis-Learn
+**Developed for the SMU Hackathon 5th Edition: Education in the Era of Artificial Intelligence.**
